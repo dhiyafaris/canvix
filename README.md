@@ -15,7 +15,7 @@ Free, open-source, self-hostable graphic design tool — a community-built [Canv
 [](https://typescriptlang.org)
 [](CONTRIBUTING.md)
 
-&lt;/div&gt;
+</div>
 
 ## What is Canvix?
 
