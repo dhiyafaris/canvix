@@ -1,6 +1,6 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;public/canvix.svg&quot; width=&quot;72&quot; alt=&quot;Canvix logo&quot; /&gt;
+<img src="public/canvix.svg" width="72" alt="Canvix logo" />
 
 # Canvix
 
